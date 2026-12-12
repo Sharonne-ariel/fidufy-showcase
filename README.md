@@ -12,10 +12,9 @@ Fidufy centralises the daily work of an accounting firm: clients, documents, dea
 
 ## Screenshots
 
-| Dashboard | Client file | Client portal |
-|---|---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Client](screenshots/client.png) | ![Portal](screenshots/portal.png) |
-
+![Dashboard](screenshots/dashboard.png)
+![AI agents](screenshots/agents.png)
+![Deadlines](screenshots/deadlines.png)
 ---
 
 ## Features
