@@ -17,6 +17,16 @@ Fidufy centralises the daily work of an accounting firm: clients, documents, dea
 ![Deadlines](screenshots/deadlines.png)
 ---
 
+## Admin dashboard
+
+A second, separate Next.js app: the owner's cockpit to run Fidufy as a business. It tracks subscribed firms, MRR, acquisition funnels, appointments and platform adoption.
+
+![Admin home](screenshots/admin-home.png)
+
+![Acquisition](screenshots/admin-acquisition.png)
+
+*Figures shown are demo data.*
+
 ## Features
 
 - **Dashboard:** live KPIs, a daily "to do" list built from real data (missing documents, upcoming deadlines, overdue invoices)
